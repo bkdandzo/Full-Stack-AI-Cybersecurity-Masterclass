@@ -301,3 +301,84 @@ const studentReports = studs.map((stud) => {
   return `Student: ${stud.name} | Age: ${stud.age}`;
 });
 console.log(studentReports);
+
+/* 
+  Challenge: 7C - Topic: Combining Array Methods
+
+  Objective:
+  Combine .filter() and .map()
+*/
+
+const workers = [
+  { name: "Ama", salary: 2500 },
+  { name: "Kofi", salary: 4000 },
+  { name: "Yaw", salary: 5500 },
+];
+
+const highEarners = workers
+  .filter((worker) => worker.salary >= 4000)
+  .map((worker) => worker.name);
+
+console.log(highEarners);
+
+/* 
+  Challenge: 7C - Generating Eligible Student Reports
+
+  Objective:
+  Combine .filter() and .map() to generate formatted reports for eligible students.
+
+  Skills:
+  - Data filtering
+  - Data transformation
+  - Method chaining
+  - Problem-solving
+  - Handling edge cases
+*/
+const minAge = 18;
+
+const eligibleStudentReports = studs
+  .filter((stud) => stud.age >= minAge)
+  .map((stud) => `Student: ${stud.name} | Age: ${stud.age}`);
+
+console.log(eligibleStudentReports);
+
+/*
+  Topic: Handling Edge Cases
+
+  Challenge: 7D - Handling Empty Reports
+
+  Objective:
+  Handle situations where no students meet the eligibility requirements.
+
+  Skills:
+  - Method chaining
+  - Conditional logic
+  - Edge case handling
+  - Critical thinking
+  - User experience
+
+  An edge case is an unusual or extreme situation your application needs to handle correctly.
+*/
+const miniAge = 25;
+
+const eligibleStudentReportss = studs
+  .filter((stud) => stud.age >= miniAge)
+  .map((stud) => `Student: ${stud.name} | Age: ${stud.age}`);
+
+console.log(eligibleStudentReportss.length);
+if (eligibleStudentReportss.length === 0) {
+  console.log(`No students meet the eligibility requirements.`);
+} else {
+  console.log(eligibleStudentReportss);
+}
+
+// Test case 2
+const numbers = [2, 5, 8, 11, 14];
+
+const result = numbers
+  .filter((number) => number > 7)
+  .map((number) => number * 2);
+
+console.log(result);
+
+

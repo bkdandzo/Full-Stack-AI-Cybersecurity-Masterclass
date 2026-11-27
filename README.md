@@ -1,9 +1,9 @@
 # Student Records Explorer
 
-A beginner JavaScript project that stores student records as an array of objects and works with them: reading nested data safely, handling missing values, formatting reports, looping through records, searching for a student, filtering groups of students and transforming records with `.map()`.
+A beginner JavaScript project that stores student records as an array of objects and works with them: reading nested data safely, handling missing values, formatting reports, looping through records, searching for a student, filtering groups of students, transforming records with `.map()` and chaining `.filter()` with `.map()`.
 
 > **Learning track:** Phase 1 (Absolute Beginner), JavaScript Data Handling Fundamentals
-> **Status:** 🚧 In progress. Lesson 7 (`.map()`) is done. `.reduce()` is next.
+> **Status:** 🚧 In progress. Lesson 7 (`.map()` and chaining with `.filter()`) is done. `.reduce()` is next.
 
 ---
 
@@ -27,6 +27,7 @@ Using this data, the program:
 - searches for a student by name and handles the case where no match is found
 - filters students by age and shows a helpful message when nobody matches
 - transforms student objects into a list of names and into ready-to-print report strings
+- chains `.filter()` and `.map()` to build reports for eligible students only, with a message when nobody qualifies
 
 ---
 
@@ -47,6 +48,8 @@ Using this data, the program:
 | 6C | Handling empty filter results | `.filter()` + `.length` check | Shows "No eligible student found" when the filtered array is empty |
 | 7A | Extracting student names | `Array.prototype.map()` | Turns an array of student objects into an array of names |
 | 7B | Generating student reports | `.map()` + template literals | Turns each student object into a readable report string |
+| 7C | Generating eligible student reports | Method chaining (`.filter().map()`) | Picks students aged 18 or older, then turns each one into a report string |
+| 7D | Handling empty reports | Chaining + `.length` check | Shows "No students meet the eligibility requirements." when the chained result is empty |
 
 ### Key snippets
 
@@ -98,6 +101,21 @@ const studNames = studs.map((stud) => stud.name);
 
 const studentReports = studs.map((stud) => `Student: ${stud.name} | Age: ${stud.age}`);
 // → [ 'Student: Ama | Age: 17', 'Student: Kofi | Age: 18', ... ]
+```
+
+**Chaining `.filter()` and `.map()`, and handling the edge case**
+```js
+const minAge = 18;
+const eligibleStudentReports = studs
+  .filter((stud) => stud.age >= minAge)
+  .map((stud) => `Student: ${stud.name} | Age: ${stud.age}`);
+// → [ 'Student: Kofi | Age: 18', 'Student: Yaw | Age: 20', 'Student: Akosua | Age: 19' ]
+
+if (eligibleStudentReports.length === 0) {
+  console.log("No students meet the eligibility requirements.");
+} else {
+  console.log(eligibleStudentReports);
+}
 ```
 
 ---
@@ -159,6 +177,15 @@ No eligible student found
   'Student: Akosua | Age: 19',
   'Student: Kwame | Age: 15'
 ]
+[ 'Kofi', 'Yaw' ]
+[
+  'Student: Kofi | Age: 18',
+  'Student: Yaw | Age: 20',
+  'Student: Akosua | Age: 19'
+]
+0
+No students meet the eligibility requirements.
+[ 16, 22, 28 ]
 ```
 
 ---
@@ -167,7 +194,7 @@ No eligible student found
 
 ```text
 JavaScript Data Handling Fundamentals/
-├── student-records.js   # All challenges, in order (1 → 7B)
+├── student-records.js   # All challenges, in order (1 → 7D)
 └── README.md
 ```
 
@@ -184,6 +211,7 @@ JavaScript Data Handling Fundamentals/
 - [x] Selecting groups of students with `.filter()` (Lesson 6)
 - [x] Handling empty filter results with `.length`
 - [x] Transforming data with `.map()` (Lesson 7)
+- [x] Chaining `.filter()` and `.map()` and handling empty results
 - [ ] Summarising data with `.reduce()`
 
 ---
@@ -198,6 +226,8 @@ JavaScript Data Handling Fundamentals/
 - A `for...of` loop over an empty array simply doesn't run, so without a check the user gets no feedback at all.
 - `.map()` returns a new array of the same length and leaves the original array unchanged.
 - `.map()` can change the shape of the data, for example turning objects into strings for reports, dropdowns or API responses.
+- Array methods can be chained: `.filter()` picks the data first, then `.map()` shapes only what is left.
+- An edge case is an unusual situation, such as nobody qualifying, and the program should still give the user clear feedback.
 
 ---
 
