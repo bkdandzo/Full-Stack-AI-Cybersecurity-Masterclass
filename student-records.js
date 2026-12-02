@@ -27,6 +27,7 @@ const students = [
   },
 ];
 
+// Optional Chaining (?.)
 console.log(students[1]?.guardian);
 
 const kids = [
@@ -104,8 +105,7 @@ for (const pupil of pupils) {
  Challenge: 5B - Building a Student Search Feature
  
  Objective:
- Find a specific student in an array using .find()
- and display the student's information.
+ Find a specific student in an array using .find() and display the student's information.
 */
 const foundStudent = pupils.find((pupil) => {
   return pupil.name === "Abena";
@@ -226,17 +226,17 @@ if (eligibleStudents.length === 0) {
   Use .map() to extract student names from an array of student objects.
  */
 
-const products = [
-  { name: "Laptop", price: 5000 },
-  { name: "Phone", price: 3000 },
-  { name: "Tablet", price: 2000 },
-];
+// const products = [
+//   { name: "Laptop", price: 5000 },
+//   { name: "Phone", price: 3000 },
+//   { name: "Tablet", price: 2000 },
+// ];
 
-const productNames = products.map((product) => {
-  return product.name;
-});
+// const productNames = products.map((product) => {
+//   return product.name;
+// });
 
-console.log(productNames);
+// console.log(productNames);
 
 const classStudents = [
   { name: "Ama", age: 17 },
@@ -372,7 +372,7 @@ if (eligibleStudentReportss.length === 0) {
   console.log(eligibleStudentReportss);
 }
 
-// Test case 2
+// Test Case 2
 const numbers = [2, 5, 8, 11, 14];
 
 const result = numbers
@@ -381,4 +381,37 @@ const result = numbers
 
 console.log(result);
 
+const products = [
+  {
+    name: "Laptop",
+    stock: 5,
+    supplier: { name: "Dell" },
+  },
+  {
+    name: "Phone",
+    stock: 0,
+    supplier: { name: "Samsung" },
+  },
+  {
+    name: "Mouse",
+    stock: 12,
+  },
+  {
+    name: "Keyboard",
+    stock: 8,
+    supplier: null,
+  },
+  {
+    name: "Monitor",
+    stock: 3,
+    supplier: { name: "" },
+  },
+];
 
+const inventoryReport = products
+  .filter((product) => product.stock > 0)
+  .map((product) => {
+    return `${product.name} | Stock: ${product.stock} | Supplier: ${product.supplier?.name ?? "Unknown"}`;
+  });
+
+console.log(inventoryReport);

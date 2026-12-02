@@ -1,9 +1,9 @@
 # Student Records Explorer
 
-A beginner JavaScript project that stores student records as an array of objects and works with them: reading nested data safely, handling missing values, formatting reports, looping through records, searching for a student, filtering groups of students, transforming records with `.map()` and chaining `.filter()` with `.map()`.
+A beginner JavaScript project that stores student records as an array of objects and works with them: reading nested data safely, handling missing values, formatting reports, looping through records, searching for a student, filtering groups of students, transforming records with `.map()`, chaining `.filter()` with `.map()`, and debugging a faulty order processing system.
 
 > **Learning track:** Phase 1 (Absolute Beginner), JavaScript Data Handling Fundamentals
-> **Status:** 🚧 In progress. Lesson 7 (`.map()` and chaining with `.filter()`) is done. `.reduce()` is next.
+> **Status:** 🚧 In progress. Lesson 7 (`.map()` and chaining with `.filter()`) is done, plus a cumulative debugging assessment. `.reduce()` is next.
 
 ---
 
@@ -28,6 +28,7 @@ Using this data, the program:
 - filters students by age and shows a helpful message when nobody matches
 - transforms student objects into a list of names and into ready-to-print report strings
 - chains `.filter()` and `.map()` to build reports for eligible students only, with a message when nobody qualifies
+- builds an inventory report that keeps only in-stock products and falls back to `"Unknown"` when supplier details are missing
 
 ---
 
@@ -50,6 +51,7 @@ Using this data, the program:
 | 7B | Generating student reports | `.map()` + template literals | Turns each student object into a readable report string |
 | 7C | Generating eligible student reports | Method chaining (`.filter().map()`) | Picks students aged 18 or older, then turns each one into a report string |
 | 7D | Handling empty reports | Chaining + `.length` check | Shows "No students meet the eligibility requirements." when the chained result is empty |
+| Practice | Inventory report | `.filter().map()` + `?.` + `??` | Keeps products with stock above 0 and prints each one with its supplier, or `"Unknown"` if there is none |
 
 ### Key snippets
 
@@ -118,6 +120,45 @@ if (eligibleStudentReports.length === 0) {
 }
 ```
 
+**Combining everything: an inventory report with missing data**
+```js
+const inventoryReport = products
+  .filter((product) => product.stock > 0)
+  .map((product) =>
+    `${product.name} | Stock: ${product.stock} | Supplier: ${product.supplier?.name ?? "Unknown"}`
+  );
+// → [ 'Laptop | Stock: 5 | Supplier: Dell', 'Mouse | Stock: 12 | Supplier: Unknown', ... ]
+```
+
+---
+
+## Debugging assessment: faulty order processing system
+
+[debugging-test.js](debugging-test.js) is part of a cumulative mastery assessment (Section 03, Question 05). A fictional store, KayTech Store, needs a report of all paid orders that shows each customer's name and order amount. The task was to review a junior developer's code, find the logical errors and fix them.
+
+| # | Bug in the original code | Why it's wrong | Fix |
+|---|--------------------------|----------------|-----|
+| 1 | `.filter((order) => { order.paid === true; })` | A function body in curly braces needs `return`. Without it the callback returns `undefined`, so no order is kept and the array is always empty | Use an implicit return: `.filter((order) => order.paid === true)` |
+| 2 | `${order.name}` | The order objects have no `name` property, so every report would say `undefined` | Use the real property: `${order.customer}` |
+| 3 | `if (orderReports === [])` | `===` compares arrays by reference, not by contents, so a new `[]` is never equal to another array and the check is always `false` | Check the length: `orderReports.length === 0` |
+| 4 | `console.log("No paid orders found.")` placed outside the `if` block | The message would print every time, even when there are paid orders | Move it inside the `if` branch |
+
+**Corrected code**
+```js
+const paidOrders = orders.filter((order) => order.paid === true);
+
+const orderReports = paidOrders.map((order) => {
+  return `${order.customer} | Amount: GH₵${order.amount}`;
+});
+
+if (orderReports.length === 0) {
+  console.log("No paid orders found.");
+} else {
+  console.log(orderReports);
+}
+// → [ 'Ama | Amount: GH₵500', 'Abena | Amount: GH₵800' ]
+```
+
 ---
 
 ## Getting started
@@ -163,7 +204,6 @@ Student: Akosua | Age: 19
 Filtering completed
 Program finished
 No eligible student found
-[ 'Laptop', 'Phone', 'Tablet' ]
 [ 'Ama', 'Kofi', 'Abena' ]
 [ 5000, 3000, 2000 ]
 [ 'Ama', 'Kofi', 'Abena', 'Yaw', 'Akosua', 'Kwame' ]
@@ -186,6 +226,12 @@ No eligible student found
 0
 No students meet the eligibility requirements.
 [ 16, 22, 28 ]
+[
+  'Laptop | Stock: 5 | Supplier: Dell',
+  'Mouse | Stock: 12 | Supplier: Unknown',
+  'Keyboard | Stock: 8 | Supplier: Unknown',
+  'Monitor | Stock: 3 | Supplier: '
+]
 ```
 
 ---
@@ -194,7 +240,8 @@ No students meet the eligibility requirements.
 
 ```text
 JavaScript Data Handling Fundamentals/
-├── student-records.js   # All challenges, in order (1 → 7D)
+├── student-records.js   # All challenges, in order (1 → 7D), plus inventory practice
+├── debugging-test.js    # Assessment: finding and fixing bugs in an order report
 └── README.md
 ```
 
@@ -212,6 +259,7 @@ JavaScript Data Handling Fundamentals/
 - [x] Handling empty filter results with `.length`
 - [x] Transforming data with `.map()` (Lesson 7)
 - [x] Chaining `.filter()` and `.map()` and handling empty results
+- [x] Debugging assessment: fixing logical errors in an order processing system
 - [ ] Summarising data with `.reduce()`
 
 ---
@@ -228,6 +276,11 @@ JavaScript Data Handling Fundamentals/
 - `.map()` can change the shape of the data, for example turning objects into strings for reports, dropdowns or API responses.
 - Array methods can be chained: `.filter()` picks the data first, then `.map()` shapes only what is left.
 - An edge case is an unusual situation, such as nobody qualifying, and the program should still give the user clear feedback.
+- `?.`, `??`, `.filter()` and `.map()` work together: filter the data, reshape it, and fill in missing values in one chain.
+- `??` only replaces `null` and `undefined`, so an empty string such as `supplier: { name: "" }` still shows as blank. Choose `??` or `||` on purpose.
+- An arrow function with curly braces needs an explicit `return`. Forgetting it is a silent bug: there's no error, just wrong results.
+- Arrays are compared by reference, so `array === []` is always `false`. Use `.length === 0` to check for an empty array.
+- Debugging means reading code carefully: check property names against the real data, and check that each line sits in the right block.
 
 ---
 
