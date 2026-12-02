@@ -42,6 +42,13 @@ Identify, explain and correct logical errors in a real-world JavaScript applicat
 // }
 
 // Correction
+const orders = [
+  { id: 101, customer: "Ama", amount: 500, paid: true },
+  { id: 102, customer: "Kofi", amount: 1200, paid: false },
+  { id: 103, customer: "Abena", amount: 800, paid: true },
+  { id: 104, customer: "Yaw", amount: 300, paid: false },
+];
+
 const paidOrders = orders.filter((order) => order.paid === true);
 
 const orderReports = paidOrders.map((order) => {
