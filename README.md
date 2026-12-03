@@ -1,9 +1,9 @@
 # Student Records Explorer
 
-A beginner JavaScript project that stores student records as an array of objects and works with them: reading nested data safely, handling missing values, formatting reports, looping through records, searching for a student, filtering groups of students, transforming records with `.map()`, chaining `.filter()` with `.map()`, and debugging a faulty order processing system.
+A beginner JavaScript project that stores student records as an array of objects and works with them: reading nested data safely, handling missing values, formatting reports, looping through records, searching for a student, filtering groups of students, transforming records with `.map()`, chaining `.filter()` with `.map()`, debugging a faulty order processing system, and building a payroll report that proves the original data was not changed.
 
 > **Learning track:** Phase 1 (Absolute Beginner), JavaScript Data Handling Fundamentals
-> **Status:** 🚧 In progress. Lesson 7 (`.map()` and chaining with `.filter()`) is done, plus a cumulative debugging assessment. `.reduce()` is next.
+> **Status:** 🚧 In progress. Lesson 7 (`.map()` and chaining with `.filter()`) is done, plus a cumulative debugging assessment and an independent payroll challenge. `.reduce()` is next.
 
 ---
 
@@ -161,6 +161,59 @@ if (orderReports.length === 0) {
 
 ---
 
+## Independent challenge: employee payroll report system
+
+[employee-reports.js](employee-reports.js) is part of the same cumulative mastery assessment (Section 04, Question 06). This time there was no broken code to fix: the task was to build a payroll report for a fictional company, KayTech Solutions, from the business requirements alone.
+
+**Requirements**
+1. Keep only active employees.
+2. Keep only employees earning at least the minimum salary (GH₵3000).
+3. Read each employee's department name safely, because some records have no department, `department: null`, or an empty name.
+4. Turn each eligible employee into a readable report line.
+5. Show "No eligible employees found." when nobody qualifies.
+6. Prove that the original employee data was not changed.
+
+**Report logic**
+```js
+const activeEmployees = employees.filter((employee) => {
+  return employee.active === true && employee.salary >= minimumSalary;
+});
+
+const minSalaryEmployees = activeEmployees.map(
+  (activeEmployee) =>
+    `${activeEmployee.name} | ${activeEmployee.department?.name ?? "Unassigned"} | GH₵${activeEmployee.salary}`,
+);
+```
+
+**Data integrity test with snapshots**
+
+A copy of the data is saved as a string before and after the report runs, and the two strings are compared:
+
+```js
+const snapshotBefore = JSON.stringify(employees);
+// ...filter and map run here...
+const snapshotAfter = JSON.stringify(employees);
+
+console.log(`Original data preserved: ${snapshotBefore === snapshotAfter}`);
+```
+
+The data is turned into a string because `===` on two arrays only checks whether they are the same object in memory. A string records every value at that moment, so if any salary, name or department changed, the two strings would differ.
+
+**Output**
+```text
+[
+  'Ama |  | GH₵4500',
+  'Yaw | Unassigned | GH₵3500',
+  'Akosua | Unassigned | GH₵5200',
+  'Kwame | IT | GH₵3000'
+]
+Original data preserved: true
+```
+
+Kofi is left out because he earns less than GH₵3000, and Abena because she is not active. Ama's department shows as blank because her department name is `""`, and `??` only replaces `null` and `undefined`.
+
+---
+
 ## Getting started
 
 ### Prerequisites
@@ -242,6 +295,7 @@ No students meet the eligibility requirements.
 JavaScript Data Handling Fundamentals/
 ├── student-records.js   # All challenges, in order (1 → 7D), plus inventory practice
 ├── debugging-test.js    # Assessment: finding and fixing bugs in an order report
+├── employee-reports.js  # Assessment: payroll report with a data integrity check
 └── README.md
 ```
 
@@ -260,6 +314,7 @@ JavaScript Data Handling Fundamentals/
 - [x] Transforming data with `.map()` (Lesson 7)
 - [x] Chaining `.filter()` and `.map()` and handling empty results
 - [x] Debugging assessment: fixing logical errors in an order processing system
+- [x] Independent challenge: payroll report with a JSON snapshot integrity check
 - [ ] Summarising data with `.reduce()`
 
 ---
@@ -281,6 +336,9 @@ JavaScript Data Handling Fundamentals/
 - An arrow function with curly braces needs an explicit `return`. Forgetting it is a silent bug: there's no error, just wrong results.
 - Arrays are compared by reference, so `array === []` is always `false`. Use `.length === 0` to check for an empty array.
 - Debugging means reading code carefully: check property names against the real data, and check that each line sits in the right block.
+- Comparing `JSON.stringify()` snapshots taken before and after some code runs is a simple way to prove the original data was not changed.
+- Checking `.length` only catches records being added or removed. A snapshot also catches changes to values inside a record, such as a different salary.
+- `const` only stops a variable from being pointed at something new. The objects inside a `const` array can still be changed.
 
 ---
 
