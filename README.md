@@ -214,6 +214,81 @@ Kofi is left out because he earns less than GH₵3000, and Abena because she is 
 
 ---
 
+## More assessment practice in debugging-test.js
+
+After fixing the order report, I added more exercises to [debugging-test.js](debugging-test.js).
+
+### 1. Paid orders of GH₵300 or more, in one chain
+The order report is rewritten as one `.filter().map()` chain with a second condition. Yaw's order is paid but under GH₵300, so it's left out.
+```js
+const orderReports = orders
+  .filter((order) => order.paid === true && order.total >= 300)
+  .map((order) => `${order.customer} | GH₵${order.total}`);
+// → [ 'Ama | GH₵500', 'Abena | GH₵800' ]
+```
+
+### 2. Premium products: two ways to write the same thing
+Find in-stock products that cost GH₵500 or more.
+
+- **Implementation A** uses a separate step for each part: `availableProducts`, then `premiumProducts`, then `productNames`. This makes it easy to `console.log()` each step while debugging.
+- **Implementation B** does it all in one chain: `.filter((p) => p.inStock === true && p.price >= 500).map((p) => p.name)`. It's shorter, but there are no in-between results to inspect.
+
+Both give `[ 'Laptop', 'Monitor', 'Webcam' ]`.
+
+### 3. Predict the output: the missing `return` trap
+```js
+const numbers = [10, 20, 30, 40, 50];
+
+const resultA = numbers.filter((number) => { number >= 30; });   // → []
+const resultB = numbers.map((number) => { number * 2; });        // → [ undefined, undefined, undefined, undefined, undefined ]
+const resultC = numbers
+  .filter((number) => number >= 30)
+  .map((number) => { number * 2; });                             // → [ undefined, undefined, undefined ]
+```
+Each callback uses curly braces with no `return`, so it returns `undefined`:
+- `.filter()` treats `undefined` as `false`, so it keeps nothing.
+- `.map()` puts `undefined` in every position, so the array keeps its length but loses its values.
+- In `resultC`, the filter works because it has no braces, so it returns its result automatically. The `.map()` still breaks.
+
+### 4. Technical interview: customer discount eligibility system
+This is Section 06, Question 08E. Build a report of customers who qualify for a discount.
+
+**Rules:** the customer must be active and must have spent at least GH₵3000. A missing or `null` membership shows as `"Standard"`. Show "No eligible customers found." if nobody qualifies. The original records must not change.
+
+```js
+const snapshotBefore = JSON.stringify(customers);
+
+const activeCustomers = customers.filter((customer) => customer.active === true);
+const minSpenders = activeCustomers.filter((customer) => customer.totalSpent >= minimumSpending);
+
+const reports = minSpenders.map((customer) =>
+  `Customer: ${customer.name} | Membership: ${customer.membership?.level ?? "Standard"} | Spent: GH₵${customer.totalSpent}`
+);
+
+if (reports.length === 0) {
+  console.log("No eligible customers found.");
+} else {
+  console.log(reports);
+}
+
+const snapshotAfter = JSON.stringify(customers);
+console.log(`Original data preserved: ${snapshotBefore === snapshotAfter}`);
+```
+
+**Output**
+```text
+[
+  'Customer: Ama | Membership: Gold | Spent: GH₵4500',
+  'Customer: Yaw | Membership: Standard | Spent: GH₵3500',
+  'Customer: Akosua | Membership: Standard | Spent: GH₵6000',
+  'Customer: Kwame | Membership: Bronze | Spent: GH₵3000'
+]
+Original data preserved: true
+```
+Kofi is left out because he spent less than GH₵3000, and Abena because she isn't active. Yaw has no `membership` field and Akosua's is `null`, so both show as `"Standard"`.
+
+---
+
 ## Getting started
 
 ### Prerequisites
@@ -294,7 +369,7 @@ No students meet the eligibility requirements.
 ```text
 JavaScript Data Handling Fundamentals/
 ├── student-records.js   # All challenges, in order (1 → 7D), plus inventory practice
-├── debugging-test.js    # Assessment: finding and fixing bugs in an order report
+├── debugging-test.js    # Assessment: order report bug fix, premium products, missing-return quiz, customer discount system
 ├── employee-reports.js  # Assessment: payroll report with a data integrity check
 └── README.md
 ```
@@ -315,6 +390,7 @@ JavaScript Data Handling Fundamentals/
 - [x] Chaining `.filter()` and `.map()` and handling empty results
 - [x] Debugging assessment: fixing logical errors in an order processing system
 - [x] Independent challenge: payroll report with a JSON snapshot integrity check
+- [x] Technical interview practice: customer discount eligibility system
 - [ ] Summarising data with `.reduce()`
 
 ---
@@ -339,6 +415,8 @@ JavaScript Data Handling Fundamentals/
 - Comparing `JSON.stringify()` snapshots taken before and after some code runs is a simple way to prove the original data was not changed.
 - Checking `.length` only catches records being added or removed. A snapshot also catches changes to values inside a record, such as a different salary.
 - `const` only stops a variable from being pointed at something new. The objects inside a `const` array can still be changed.
+- Splitting a chain into named steps makes it easier to debug. One chain is shorter. Both give the same result.
+- A missing `return` breaks `.filter()` and `.map()` differently: `.filter()` returns an empty array, while `.map()` returns an array full of `undefined`.
 
 ---
 
