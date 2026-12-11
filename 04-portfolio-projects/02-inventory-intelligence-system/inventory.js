@@ -170,8 +170,9 @@ console.log("Available category:", availableCategoryProducts.length);
 /*
  * FULL-STACK SOFTWARE ENGINEERING MASTERCLASS
  *
- * Phase: 1 - Absolute Beginner
- * Module: JavaScript Data Handling Fundamentals
+ * Phase: 01 - Absolute Beginner
+ * Module: 06 - JavaScript Data Handling
+ * Topic: Data Transformation and Defensive Programming
  *
  * Portfolio Project: 02
  * Project: Inventory Intelligence System
@@ -182,13 +183,15 @@ console.log("Available category:", availableCategoryProducts.length);
  *
  * Skills:
  * - Data transformation
- * - Array method chaining
  * - Template literals
+ * - Array methods
  * - Optional chaining
  * - Nullish coalescing
  * - Defensive programming
  * - Business reporting
  */
+
+//
 
 // SECTION 10: COMPLETE INVENTORY REPORT
 
