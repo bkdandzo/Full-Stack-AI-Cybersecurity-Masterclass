@@ -1,0 +1,1 @@
+Existing source files and Git metadata preserved byte-for-byte. New folders contain README placeholders so Git tracks them. Original full syllabus unavailable; topic ordering is proposed. Current checkpoint: Inventory Intelligence System Challenge 3C. Existing exercises remain in their established module exercise folders; topic directories are for future organization.

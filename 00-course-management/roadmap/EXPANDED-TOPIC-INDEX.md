@@ -1,0 +1,260 @@
+# Expanded curriculum folder index
+
+Proposed topic-level expansion of the available course outline, not a verified transcription of the original 35-module syllabus. Existing module numbers and work are retained to avoid breaking links.
+
+## 01-phase-1-foundations
+- 01-internet-and-networking
+  - internet
+  - networks
+  - ip-addresses
+  - dns
+  - client-server
+  - http
+  - urls
+  - json
+  - web-apis
+- 02-git-and-github
+  - terminal
+  - git-setup
+  - repositories
+  - commits
+  - branches
+  - merging
+  - remotes
+  - pull-requests
+- 03-html
+  - document-structure
+  - semantic-html
+  - forms
+  - tables
+  - accessibility
+- 04-css
+  - selectors
+  - cascade
+  - box-model
+  - flexbox
+  - grid
+  - responsive-design
+  - variables
+  - animations
+- 05-javascript-fundamentals
+  - variables
+  - data-types
+  - operators
+  - coercion
+  - conditionals
+  - loops
+  - functions
+  - scope
+  - arrays
+  - objects
+  - errors
+- 06-javascript-data-handling
+  - nested-objects
+  - optional-chaining
+  - nullish-coalescing
+  - template-literals
+  - for-of
+  - find
+  - filter
+  - map
+  - chaining
+  - reduce
+  - references-and-mutation
+  - sorting
+  - destructuring
+  - spread-and-rest
+- 07-dom-and-browser-apis
+  - dom-selection
+  - events
+  - forms
+  - rendering
+  - local-storage
+  - browser-debugging
+- 08-asynchronous-javascript
+  - callbacks
+  - promises
+  - async-await
+  - fetch
+  - error-handling
+- 09-foundation-assessments
+  - recall
+  - debugging
+  - coding
+  - practical-projects
+- 10-development-workflow
+  - npm
+  - modules
+  - linting
+  - formatting
+  - debugging
+  - documentation
+## 02-phase-2-intermediate
+- 01-advanced-javascript
+  - closures
+  - prototypes
+  - classes
+  - modules
+  - event-loop
+  - functional-programming
+- 02-typescript
+  - types
+  - interfaces
+  - unions
+  - generics
+  - narrowing
+  - configuration
+- 03-react
+  - components
+  - props
+  - state
+  - hooks
+  - forms
+  - routing
+  - context
+  - data-fetching
+- 04-tailwind-css
+  - utilities
+  - responsive-layouts
+  - design-systems
+  - accessibility
+- 05-nodejs
+  - runtime
+  - npm
+  - filesystem
+  - modules
+  - events
+  - streams
+- 06-expressjs
+  - routing
+  - middleware
+  - controllers
+  - validation
+  - error-handling
+- 07-mongodb-and-mongoose
+  - documents
+  - crud
+  - schemas
+  - validation
+  - indexes
+  - aggregation
+- 08-postgresql-and-sql
+  - relational-modeling
+  - queries
+  - joins
+  - transactions
+  - indexes
+  - prisma
+- 09-rest-api-development
+  - resources
+  - http-semantics
+  - pagination
+  - filtering
+  - openapi
+  - graphql-introduction
+- 10-authentication-and-authorization
+  - passwords
+  - sessions
+  - jwt
+  - oauth
+  - roles
+  - permissions
+- 11-fullstack-integration
+  - mern
+  - sql-backed-apps
+  - frontend-backend-integration
+  - environment-configuration
+- 12-software-testing
+  - unit-tests
+  - integration-tests
+  - vitest
+  - jest
+  - supertest
+  - playwright
+  - test-design
+- 13-intermediate-assessments
+  - coding
+  - debugging
+  - interviews
+  - take-home-projects
+## 03-phase-3-advanced
+- 01-nextjs
+  - app-router
+  - rendering
+  - server-components
+  - route-handlers
+  - deployment
+- 02-advanced-backend-engineering
+  - queues
+  - background-jobs
+  - websockets
+  - transactions
+  - idempotency
+- 03-software-architecture
+  - modularity
+  - clean-architecture
+  - design-patterns
+  - refactoring
+  - domain-modeling
+- 04-system-design
+  - scalability
+  - load-balancing
+  - distributed-systems
+  - consistency
+  - reliability
+- 05-data-structures-and-algorithms
+  - complexity
+  - arrays
+  - linked-lists
+  - stacks
+  - queues
+  - hash-maps
+  - trees
+  - graphs
+  - searching
+  - sorting
+- 06-application-security
+  - owasp
+  - threat-modeling
+  - secure-coding
+  - secrets
+  - dependency-security
+- 07-docker
+  - images
+  - containers
+  - dockerfiles
+  - compose
+  - networking
+- 08-ci-cd
+  - github-actions
+  - automated-tests
+  - build-pipelines
+  - releases
+  - rollback
+- 09-cloud-and-deployment
+  - aws
+  - hosting
+  - dns-tls
+  - infrastructure
+  - deployment-strategies
+- 10-performance-and-caching
+  - profiling
+  - redis
+  - database-optimization
+  - frontend-performance
+- 11-observability-and-maintenance
+  - logs
+  - metrics
+  - tracing
+  - incident-response
+  - maintenance
+- 12-ai-assisted-engineering
+  - prompting
+  - code-review
+  - verification
+  - ai-integration
+  - privacy
+- 13-advanced-assessments
+  - system-design
+  - interviews
+  - production-projects
