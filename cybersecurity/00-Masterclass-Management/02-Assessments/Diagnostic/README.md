@@ -1,0 +1,3 @@
+# Diagnostic
+
+Status: Planned.

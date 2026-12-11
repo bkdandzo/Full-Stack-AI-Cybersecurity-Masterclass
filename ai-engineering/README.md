@@ -1,0 +1,82 @@
+# AI Engineering Master Class
+
+## Overview
+
+This repository documents my journey from foundational artificial intelligence concepts to advanced AI engineering and production-ready system development.
+
+My objective is to develop practical engineering skills, solve real-world business problems and build reliable, secure and scalable AI applications.
+
+## Learning Roadmap
+
+### Phase 1 — Absolute Beginner
+
+- Artificial intelligence fundamentals
+- Python programming
+- Mathematics and statistics for AI
+- Data engineering foundations
+- Machine learning fundamentals
+- Model development and evaluation
+
+### Phase 2 — Intermediate
+
+- Applied machine learning
+- Deep learning
+- Computer vision
+- Natural language processing
+- Transformers and large language models
+- Retrieval-augmented generation
+- AI application development
+
+### Phase 3 — Advanced
+
+- Advanced LLM engineering
+- Agentic AI systems
+- MLOps and LLMOps
+- AI security and governance
+- Cloud infrastructure
+- Scalable AI system design
+- Enterprise AI projects
+
+## Learning Methodology
+
+My training follows an accelerated mastery-through-building approach combining:
+
+- Conceptual understanding
+- Practical implementation
+- Independent problem-solving
+- Debugging and automated testing
+- Real-world portfolio projects
+- Technical interview preparation
+- Continuous industry-aligned learning
+
+## Portfolio Projects
+
+| Project                             | Status      |
+| ----------------------------------- | ----------- |
+| Mobile Money Fraud Detection System | Planned     |
+| Business Automation Toolkit         | Planned     |
+| Customer Segmentation System        | In progress |
+
+## Technologies
+
+The planned technology stack includes Python, SQL, Git, NumPy, Pandas, Scikit-learn, PyTorch, FastAPI, Docker, cloud platforms and modern AI engineering frameworks.
+
+## Current Learning Progress
+
+Last updated 2026-12-11.
+
+- **Learning position.** Phase 1 (Absolute Beginner), Module 01 (Introduction to Artificial Intelligence), Lesson 1.1 (What Is Artificial Intelligence?), Topic 7 (Types of Machine Learning), Subtopic 7.2 (Unsupervised Learning).
+- **Completed assessment.** Concept 7.2.1, Fundamental Understanding. Assessment 11A passed with **15/15 (100%)**. The result comes from the previous ChatGPT learning conversation on December 11, 2026, as reported in the reconciliation. The local [11A assessment file](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-01-fundamental-understanding/assessment-11a.md) is empty.
+- **Competency evidence.** The 11A result records conceptual understanding of unsupervised learning. Local notes describe learning from unlabeled data, customer segmentation, and the need to validate discovered patterns. Those notes have uncommitted edits. [Concept 7.2.1 notes](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-01-fundamental-understanding/notes.md)
+- **Current concept and next action.** Concept 7.2.2, Measuring Similarity. Assessment 11B is awaiting independent submission. Use the original exercise with A = 120, B = 135, C = 45 and D = 110. Independently calculate the requested distances, use Python’s `abs()`, and explain the limitations of single-feature similarity.
+- **Outstanding evidence.** Distance calculation and interpretation are awaiting assessment. The local [similarity exercise](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-02-how-unsupervised-learning-works/01-measuring-similarity.py) and [11B submission file](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-02-how-unsupervised-learning-works/assessment-11b.py) are empty.
+
+## Professional Objectives
+
+I aim to develop the technical and problem-solving skills required to work as an AI engineer, build intelligent applications and deliver practical AI solutions to businesses.
+
+## Repository Purpose
+
+This repository serves as a record of my learning progress, practical implementations, independent assessments and professional portfolio development.
+
+It will evolve continuously as I develop new engineering competencies.
