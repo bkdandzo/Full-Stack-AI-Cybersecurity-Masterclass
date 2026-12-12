@@ -166,7 +166,6 @@ console.log("Out of stock:", outOfStockProducts.length);
 console.log("Low stock:", lowStockProducts.length);
 console.log("Available category:", availableCategoryProducts.length);
 
-
 /*
  * FULL-STACK SOFTWARE ENGINEERING MASTERCLASS
  *
@@ -191,12 +190,41 @@ console.log("Available category:", availableCategoryProducts.length);
  * - Business reporting
  */
 
-//
+// Business requirements
+// - Transform all products using .map().
+// - Store the resulting array in inventoryReports.
+// - Include ID, name, category, stock and supplier name.
+// - Use "Unknown Supplier" when the supplier name is null or undefined.
+// - Preserve empty supplier names.
+// - Display the resulting array without modifying the original products.
 
 // SECTION 10: COMPLETE INVENTORY REPORT
-
+// Task 3C.1
+const inventoryReports = products.map(
+  (product) =>
+    `ID: ${product.productId} | ${product.name} | ${product.category} | Stock: ${product.stock} | Supplier: ${product.supplier?.name ?? "Unknown Supplier"}`,
+);
+console.log(inventoryReports);
 
 // SECTION 11: LOW-STOCK REPORT
-
+// Task 3C.2 - Generate restocking alerts
+const lowStockReports = lowStockProducts.map(
+  (product) => `RESTOCK ALERT | ${product.name} | Remaining: ${product.stock}`,
+);
+if (lowStockReports.length === 0) {
+  console.log("No products require restocking.");
+} else {
+  console.log(lowStockReports);
+}
 
 // SECTION 12: AVAILABLE CATEGORY REPORT
+// Task 3C.3 - Generate category availability reports
+const availableCategoryReports = availableCategoryProducts.map(
+  (product) =>
+    `${product.name} | ${product.category} | Available units: ${product.stock}`,
+);
+if (availableCategoryReports.length === 0) {
+  console.log("No available products in this category.");
+} else {
+  console.log(availableCategoryReports);
+}
