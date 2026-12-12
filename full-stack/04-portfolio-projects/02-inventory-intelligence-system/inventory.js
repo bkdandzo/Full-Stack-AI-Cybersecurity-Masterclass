@@ -228,3 +228,14 @@ if (availableCategoryReports.length === 0) {
 } else {
   console.log(availableCategoryReports);
 }
+
+// Challenge: 3D - Application Integration and Data Integrity
+// ======================================================
+
+// SECTION 13: INVENTORY SUMMARY
+
+// Write your implementation here.
+
+// SECTION 14: DATA INTEGRITY VERIFICATION
+
+// Write your implementation here.
