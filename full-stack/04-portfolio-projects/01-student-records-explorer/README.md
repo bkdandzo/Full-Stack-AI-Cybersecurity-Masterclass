@@ -129,8 +129,8 @@ if (eligibleStudentReports.length === 0) {
 
 ### Run it
 ```bash
-git clone https://github.com/bkdandzo/FullStack-Software-Engineering-Masterclass.git
-cd FullStack-Software-Engineering-Masterclass/04-portfolio-projects/01-student-records-explorer
+git clone https://github.com/bkdandzo/Full-Stack-AI-Cybersecurity-Masterclass.git
+cd Full-Stack-AI-Cybersecurity-Masterclass/full-stack/04-portfolio-projects/01-student-records-explorer
 node student-records.js
 ```
 

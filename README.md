@@ -4,7 +4,9 @@
 
 Full Stack is the primary track. Begin each study session at the [Full Stack checkpoint](full-stack/PROGRESS.md). Use the [course roadmap](full-stack/00-course-management/roadmap/EXPANDED-TOPIC-INDEX.md) to see where the current lesson fits.
 
-**Current task — Challenge 3C, Report Generation and Defensive Programming.** Resume Phase 1, Module 06 (JavaScript Data Handling), Assessment 01, Section 07. Open the [practical assignment](full-stack/01-phase-1-foundations/06-javascript-data-handling/03-assessments/assessment-01-cumulative-mastery/section-07-practical-assignment/README.md) and continue independently in [inventory.js](full-stack/04-portfolio-projects/02-inventory-intelligence-system/inventory.js) for Stage 03 of the Inventory Intelligence System.
+**December 12, 2026 · Inventory Intelligence System.** The project now prints a full inventory report, flags products that need restocking, and lists available products in the selected category. Challenge 3C is implemented and awaiting assessment. [Project README](full-stack/04-portfolio-projects/02-inventory-intelligence-system/README.md)
+
+The current lesson is Phase 1, Module 06 (JavaScript Data Handling), Assessment 01, Section 07. [Practical assignment](full-stack/01-phase-1-foundations/06-javascript-data-handling/03-assessments/assessment-01-cumulative-mastery/section-07-practical-assignment/README.md)
 
 Use feedback on your Full Stack assignment to choose your next task. Bring in a supporting lesson when it helps answer a question in the current project. For example, when adding user accounts to a web application, consult the cybersecurity access-control topics. The current JavaScript challenge can be completed on its own.
 
