@@ -231,11 +231,45 @@ if (availableCategoryReports.length === 0) {
 
 // Challenge: 3D - Application Integration and Data Integrity
 // ======================================================
+// Data integrity means ensuring that your data remains accurate, consistent and protected from unintended changes.
 
 // SECTION 13: INVENTORY SUMMARY
+console.log("\n========== INVENTORY SUMMARY ==========\n");
+console.log(`Total registered products: ${products.length}`);
+console.log(`In-stock products: ${inStockProducts.length}`);
+console.log(`Out-of-stock products: ${outOfStockProducts.length}`);
+console.log(`Low-stock products: ${lowStockProducts.length}`);
+console.log(`Low-stock threshold: ${lowStockThreshold}`);
+console.log(`Selected category: ${selectedCategory}`);
+console.log(
+  `Available products in selected category: ${availableCategoryProducts.length}`,
+);
+console.log("\n=======================================\n");
 
-// Write your implementation here.
+// // TEMPORARY TEST: Simulate unintended data mutation
+// //products[0].stock = 999;
 
 // SECTION 14: DATA INTEGRITY VERIFICATION
+const snapshotAfter = JSON.stringify(products);
 
-// Write your implementation here.
+if (snapshotBefore === snapshotAfter) {
+  console.log("Data integrity check: PASSED");
+  console.log("Original inventory records remain unchanged.");
+} else {
+  console.log("Data integrity check: FAILED");
+  console.log("Original inventory records have been modified.");
+}
+
+// Task 3D.3 — Independent engineering reasoning
+// const employees = [
+//   { name: "Ama", salary: 3000 },
+//   { name: "Kofi", salary: 4500 },
+// ];
+
+// const selectedEmployees = employees.filter(
+//   (employee) => employee.salary > 3500,
+// );
+
+// selectedEmployees[0].salary = 6000;
+
+// console.log(employees[1].salary);
