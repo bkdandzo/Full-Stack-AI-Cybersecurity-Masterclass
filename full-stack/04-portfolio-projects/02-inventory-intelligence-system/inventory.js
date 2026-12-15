@@ -23,6 +23,7 @@
  */
 
 // SECTION 01: APPLICATION DATA
+// const products = [];
 const products = [
   {
     productId: 101,
@@ -98,7 +99,7 @@ const products = [
 // Challenge: 3A - Inventory Foundation
 // SECTION 02: APPLICATION CONFIGURATION
 const searchId = 103;
-const lowStockThreshold = 5;
+const lowStockThreshold = 4;
 const selectedCategory = "Accessories";
 
 // SECTION 03: ORIGINAL DATA SNAPSHOT

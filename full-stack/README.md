@@ -8,4 +8,4 @@ Central learning repository. Original code preserved.
 - [Progress](PROGRESS.md)
 - [Migration and audit](00-course-management/MIGRATION.md)
 
-Current task: Challenge 3C in [inventory.js](04-portfolio-projects/02-inventory-intelligence-system/inventory.js).
+Current task: Stage 04 testing. Finish Task 4B.3, Defect Detection, in the [test plan](04-portfolio-projects/02-inventory-intelligence-system/docs/test-plan.md), then continue Challenge 4C, Automated Testing, in [inventory.test.js](04-portfolio-projects/02-inventory-intelligence-system/inventory.test.js).
