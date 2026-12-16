@@ -1,3 +1,6 @@
+// TOPIC: SOFTWARE TESTING
+// STAGE 04: TESTING AND DEBUGGING
+
 // What is software testing?
 // Software testing is the process of checking whether an application behaves as expected under different conditions.
 
@@ -22,7 +25,6 @@
 // Checks whether previously working functionality still works after code changes.
 // Example: Confirming product searching still works after adding reporting features.
 
-
 // Boundary-value analysis (BVA)
 // Boundary-value analysis is a testing technique that focuses on values immediately below, at and immediately above a limit. Boundary testing helps us detect mistakes such as accidentally writing < instead of <=, or >= instead of >.
 // These are common examples of off-by-one errors.
@@ -33,7 +35,6 @@
 // Task 4B.3 — Defect Detection
 // Defect detection is the process of identifying mistakes that cause an application to behave differently from its requirements.
 
-
 // Challenge 4C — Automated Testing
 // Automated testing allows us to write code that tests other code.
 // An assertion is a statement that checks whether an expected condition is true.
@@ -43,7 +44,7 @@
 // Here is the basic structure of a test:
 // test("Addition should return 8", () => {
 //     const actual = 5 + 3;
-  
+
 //     assert.strictEqual(actual, 8);
 //   });
 

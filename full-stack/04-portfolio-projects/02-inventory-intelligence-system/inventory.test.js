@@ -5,6 +5,7 @@
 // STAGE 04: TESTING AND DEBUGGING
 // CHALLENGE 4C.1: INTRODUCTION TO ASSERTIONS
 
+const { isLowStock } = require("./inventory-utils");
 // const assert = require("node:assert/strict");
 
 // const stock = 5;
@@ -24,7 +25,7 @@ test("Stock equal to threshold should count as low stock", () => {
   const stock = 5;
   const threshold = 5;
 
-  const actual = stock > 0 && stock <= threshold;
+  const actual = isLowStock(stock, threshold);
 
   assert.strictEqual(actual, true);
 });
@@ -33,7 +34,7 @@ test("Zero stock should not count as low stock (out of stock)", () => {
   const stock = 0;
   const threshold = 5;
 
-  const actual = stock > 0 && stock <= threshold;
+  const actual = isLowStock(stock, threshold);
 
   assert.strictEqual(actual, false);
 });
@@ -42,7 +43,7 @@ test("Stock just above threshold should not count as low stock", () => {
   const stock = 6;
   const threshold = 5;
 
-  const actual = stock > 0 && stock <= threshold;
+  const actual = isLowStock(stock, threshold);
 
   assert.strictEqual(actual, false);
 });

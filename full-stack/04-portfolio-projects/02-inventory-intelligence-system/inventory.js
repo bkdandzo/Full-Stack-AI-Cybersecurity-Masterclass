@@ -22,6 +22,8 @@
  * - Data integrity
  */
 
+const { isLowStock } = require("./inventory-utils");
+
 // SECTION 01: APPLICATION DATA
 // const products = [];
 const products = [
@@ -99,7 +101,7 @@ const products = [
 // Challenge: 3A - Inventory Foundation
 // SECTION 02: APPLICATION CONFIGURATION
 const searchId = 103;
-const lowStockThreshold = 4;
+const lowStockThreshold = 5;
 const selectedCategory = "Accessories";
 
 // SECTION 03: ORIGINAL DATA SNAPSHOT
@@ -135,8 +137,8 @@ console.log(`Out-of-stock products: ${outOfStockProducts.length}`);
 console.log(outOfStockProducts);
 
 // Task 3B.3 — Low-stock products
-const lowStockProducts = products.filter(
-  (product) => product.stock > 0 && product.stock <= lowStockThreshold,
+const lowStockProducts = products.filter((product) =>
+  isLowStock(product.stock, lowStockThreshold),
 );
 console.log(`Low-stock products: ${lowStockProducts.length}`);
 console.log(lowStockProducts);
