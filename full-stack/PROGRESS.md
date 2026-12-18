@@ -1,8 +1,8 @@
 # Course progress
 
-Last updated 2026-12-14. This is the authoritative full-stack learning checkpoint.
+Last updated 2026-12-16. This is the authoritative full-stack learning checkpoint.
 
-Phase 1 (Foundations), Module 06 (JavaScript Data Handling), Assessment 01, Section 07. Project 02 is the Inventory Intelligence System. Stage 03 is complete, assessed at 30/30. Continue **Stage 04, Challenge 4A — Test Design and Test Cases** independently.
+Phase 1 (Foundations), Module 06 (JavaScript Data Handling), Assessment 01, Section 07. Project 02 is the Inventory Intelligence System. Stage 03 is complete, assessed at 30/30. Stage 04 is in progress and not yet assessed. Continue **Stage 04, Task 4B.3 — Defect Detection** independently, then the rest of Challenge 4C, Automated Testing.
 
 ## Recorded assessment results
 
@@ -16,7 +16,10 @@ The marks below come from the course conversation and were confirmed in the Chat
 
 - Commit `be213a9` includes three Challenge 3C reports covering the full inventory, low stock and category availability. [Inventory source](04-portfolio-projects/02-inventory-intelligence-system/inventory.js)
 - Commit `5d8fb7d` adds the Challenge 3D inventory summary and before/after data integrity check. On 2026-12-14 the check printed `PASSED` on the original data and `FAILED` on a temporary copy with one stock value changed.
-- The Stage 04 [test plan](04-portfolio-projects/02-inventory-intelligence-system/docs/test-plan.md) has been started. Test cases are still to be written.
+- Commit `87cfd81` (2026-12-15) adds the Stage 04 [test plan](04-portfolio-projects/02-inventory-intelligence-system/docs/test-plan.md) and the first automated tests. It covers 4A: test cases TC-001 to TC-007. It covers 4B.1: the low-stock boundary table, TC-008 to TC-014. It covers 4B.2: the empty-inventory run. And it covers 4C.1–4C.2: three low-stock boundary tests in [inventory.test.js](04-portfolio-projects/02-inventory-intelligence-system/inventory.test.js) using `node:test`. Task 4B.3, defect detection, has a heading and definition only.
+- Commit `efc0f51` (2026-12-16), Task 4C.3, moves the low-stock rule into `isLowStock()` in [inventory-utils.js](04-portfolio-projects/02-inventory-intelligence-system/inventory-utils.js). `inventory.js` and the tests now both use it. On 2026-12-16 `node --test` passed 3 of 3, and `inventory.js` reported 4 low-stock products at threshold 5.
+- Mistakes recorded on 2026-12-16, from the terminal history and the learner's confirmation. During the refactor, the low-stock count dropped from 4 to 3 at threshold 5 while the tests still passed. Later, the "stock equal to threshold" test failed with `ERR_ASSERTION`. Both were real bugs, and the learner fixed both. The exact cause of each was not recorded. Lesson: tests must call the code the app actually runs.
+- Stage 04 work is not yet assessed.
 - Earlier threshold and category retests remain outstanding. Continue with testing, refactoring, documentation, and technical defence, then the `reduce` lesson.
 - Preserve credit recorded in the course conversation where a standalone submission is missing. [Migration record](00-course-management/MIGRATION.md)
 

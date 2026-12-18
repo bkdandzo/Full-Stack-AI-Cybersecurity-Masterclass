@@ -4,7 +4,7 @@
 
 Full Stack is the primary track. Begin each study session at the [Full Stack checkpoint](full-stack/PROGRESS.md). Use the [course roadmap](full-stack/00-course-management/roadmap/EXPANDED-TOPIC-INDEX.md) to see where the current lesson fits.
 
-**December 12, 2026 · Inventory Intelligence System.** The project now prints a full inventory report, flags products that need restocking, and lists available products in the selected category. Challenge 3C is implemented and awaiting assessment. [Project README](full-stack/04-portfolio-projects/02-inventory-intelligence-system/README.md)
+**December 16, 2026 · Inventory Intelligence System.** Stage 03 is complete and assessed at 30/30. Stage 04 (testing and debugging) is in progress. The low-stock rule is now one reusable function, `isLowStock()`, shared by the app and its automated tests, so the tests check the code the app really runs. All 3 tests pass. Defect detection (Task 4B.3) is next. [Project README](full-stack/04-portfolio-projects/02-inventory-intelligence-system/README.md)
 
 The current lesson is Phase 1, Module 06 (JavaScript Data Handling), Assessment 01, Section 07. [Practical assignment](full-stack/01-phase-1-foundations/06-javascript-data-handling/03-assessments/assessment-01-cumulative-mastery/section-07-practical-assignment/README.md)
 
