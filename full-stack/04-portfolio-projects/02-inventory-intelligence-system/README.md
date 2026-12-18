@@ -6,6 +6,12 @@ A JavaScript application that automates inventory reviews: finding available, lo
 
 > Usage documentation is scheduled for Stage 6. See the [authoritative course progress record](../../PROGRESS.md) for the current checkpoint.
 
+## 2026-12-18 checkpoint
+
+The tables below reflect the December 16 record. The working files now include 4C.4 category filtering and array tests. On December 18, all seven tests passed locally (three low-stock and four category tests). The learner used AI help for some testing work. Record this as **Assisted** practice. Independent testing mastery remains pending.
+
+The course update reports 4D.1 pending. Check the original brief and resolve the open 4B.3 record before proceeding. See the [grade discrepancy and next steps](../../PROGRESS.md#2026-12-18-stage-04-clarification). Keep the original assessment scope. Ask the learner to explain the code and interpret the run, then reassess testing separately with a fresh equivalent task after targeted practice.
+
 ## Stage progress
 
 | Stage | Marks | Status |

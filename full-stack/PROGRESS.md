@@ -19,3 +19,15 @@ The marks below come from the course conversation and were confirmed in the Chat
 - The Stage 04 [test plan](04-portfolio-projects/02-inventory-intelligence-system/docs/test-plan.md) has been started. Test cases are still to be written.
 - Earlier threshold and category retests remain outstanding. Continue with testing, refactoring, documentation, and technical defence, then the `reduce` lesson.
 - Preserve credit recorded in the course conversation where a standalone submission is missing. [Migration record](00-course-management/MIGRATION.md)
+
+## 2026-12-18 Stage 04 clarification
+
+Codex checked the local files against the December 18 policy update. This entry takes precedence for navigation. The December 16 record above remains intact.
+
+**Resume Phase 1, Module 06, Assessment 01, Section 07 — Practical Engineering Assignment.** Project 02, Inventory Intelligence System, Stage 04 (Testing and Debugging). The course update reports 4D.1 pending. The local test plan ends at the 4B.3 heading and the working files include 4C.4. Confirm the original 4D.1 brief and the disposition of 4B.3 before assigning work. Keep earlier threshold and category retests open.
+
+**Grades.** Both sources agree on 87/100 for Sections 1–6. The local record shows 54/100 overall (54/55 assessed), with Stage 04 ungraded. The update reports 69/100 (69/70 assessed), including 15/20 for Stage 04. No local marking record confirms those later figures. Preserve the original scores pending evidence.
+
+**Testing — Assisted practice, independent mastery pending.** The learner reported help from ChatGPT and Claude on some testing answers and limited confidence. The extent of help is unknown. Codex ran `node --test inventory.test.js` in the project with Node.js v24.18.0. All seven tests passed. This verifies the current run only.
+
+Finish the original Inventory requirements with guided support as needed, including refactoring, documentation and technical defence. Then check prerequisites for `.reduce()` and continue manual checks. Follow the [testing sequence](00-course-management/roadmap/EXPANDED-TOPIC-INDEX.md) and record a fresh independent retest separately.

@@ -2,6 +2,23 @@
 
 Proposed topic-level expansion of the available course outline, not a verified transcription of the original 35-module syllabus. Existing module numbers and work are retained to avoid breaking links.
 
+## Learning sequence
+
+1. **Phase 1 — Foundations.** Finish the Inventory milestone under its original requirements. Use guided practice where needed. Have the learner explain what the code does, run checks and interpret the results. Keep pending assessment answers private.
+2. **Next JavaScript lesson — `.reduce()`.** First check how a function takes parameters, what a callback returns and how scope affects an array method. Address gaps with a small worked example, then let the learner trace and build a new example. Continue portfolio features with simple manual checks.
+3. **Build depth as features need it.** Cover object references and copying before checking for unintended changes, destructuring when extracting fields, modules when sharing functions and error handling before asynchronous JavaScript. Revisit only the gaps that block the next step.
+4. **Phase 2 — Intermediate.** Connect React to Node.js and Express services. Practice MongoDB and relational databases such as PostgreSQL, API security and integration tests.
+5. **Phase 3 — Advanced/expert.** Extend projects with application security, cloud deployment, DevOps and AI-assisted engineering. Keep the topic index below as the wider curriculum.
+
+### Automated testing progression
+
+Return to automation as soon as the relevant foundations are ready, starting during project work. Keep using manual checks alongside it.
+
+1. State a business rule, select inputs and independently predict the expected result.
+2. Write an assertion, apply it to the real reusable function and run it with a test runner.
+3. Isolate each test's data. Diagnose a failure by comparing expected and actual behavior. Add boundary and edge cases.
+4. Once the gaps are addressed, use a fresh equivalent [independent checkpoint](../../01-phase-1-foundations/06-javascript-data-handling/03-assessments/README.md) and record it separately. Add integration tests when multiple parts work together.
+
 ## 01-phase-1-foundations
 - 01-internet-and-networking
   - internet
