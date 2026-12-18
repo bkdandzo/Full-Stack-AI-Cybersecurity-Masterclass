@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository documents my progressive journey from cybersecurity fundamentals to advanced security engineering through structured learning, hands-on laboratories, independent investigations and professional portfolio projects.
+This track documents my progressive journey from cybersecurity fundamentals to advanced security engineering through structured learning, hands-on laboratories, independent investigations and professional portfolio projects.
 
 My objective is to develop practical cybersecurity expertise, strong problem-solving skills and industry-ready competencies for employment, independent consulting and security product development.
 
@@ -13,6 +13,8 @@ My objective is to develop practical cybersecurity expertise, strong problem-sol
 | Phase 1 | Absolute Beginner and Technical Foundations        | In Progress |
 | Phase 2 | Intermediate Cybersecurity and Security Operations | Upcoming    |
 | Phase 3 | Advanced Cybersecurity and Security Engineering    | Upcoming    |
+
+Use the [38-module roadmap](00-Masterclass-Management/masterclass-roadmap.md) to navigate the three phases. The [AI for Cybersecurity pathway](00-Masterclass-Management/masterclass-roadmap.md#ai-for-cybersecurity) connects existing lessons, labs and projects across those phases.
 
 ## Core Competencies
 
@@ -52,7 +54,7 @@ My objective is to develop practical cybersecurity expertise, strong problem-sol
 
 ## Professional Portfolio
 
-This repository will feature progressively developed cybersecurity projects covering:
+This track will feature progressively developed cybersecurity projects covering:
 
 - Security risk assessments
 - System hardening
@@ -90,6 +92,4 @@ This repository is intended for educational and professional development purpose
 
 ## Current Status
 
-Phase 1: Cybersecurity Fundamentals
-
-This repository is actively maintained as I develop and demonstrate my cybersecurity competencies.
+Resume at [M01, T01, Lesson 1.1, Concept 01](00-Masterclass-Management/current-checkpoint.md). The [progress tracker](00-Masterclass-Management/progress-tracker.md) records AS1.1A as unverified. Check for earlier responses or tutor feedback before continuing the diagnostic independently.

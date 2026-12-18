@@ -2,20 +2,26 @@
 
 ## Overview
 
-This repository documents my journey from foundational artificial intelligence concepts to advanced AI engineering and production-ready system development.
+This track documents my journey from foundational artificial intelligence concepts to advanced AI engineering and production-ready system development.
 
 My objective is to develop practical engineering skills, solve real-world business problems and build reliable, secure and scalable AI applications.
 
 ## Learning Roadmap
 
+Resume at [Measuring Similarity, Assessment 11B](#current-learning-progress). The 20 topics below describe the curriculum. Only the six Phase 1 modules have assigned numbers.
+
 ### Phase 1 — Absolute Beginner
 
-- Artificial intelligence fundamentals
-- Python programming
-- Mathematics and statistics for AI
-- Data engineering foundations
-- Machine learning fundamentals
-- Model development and evaluation
+| Module | Roadmap topic | Existing folder |
+| --- | --- | --- |
+| 01 | Artificial intelligence fundamentals | [module-01-introduction-to-ai](01-phase-1-absolute-beginner/module-01-introduction-to-ai) |
+| 02 | Python programming | [module-02-python-programming](01-phase-1-absolute-beginner/module-02-python-programming) |
+| 03 | Mathematics and statistics for AI | [module-03-mathematics-for-ai](01-phase-1-absolute-beginner/module-03-mathematics-for-ai) |
+| 04 | Data engineering foundations | [module-04-data-engineering-foundations](01-phase-1-absolute-beginner/module-04-data-engineering-foundations) |
+| 05 | Machine learning fundamentals | [module-05-machine-learning-fundamentals](01-phase-1-absolute-beginner/module-05-machine-learning-fundamentals) |
+| 06 | Model development and evaluation | [module-06-building-first-ml-models](01-phase-1-absolute-beginner/module-06-building-first-ml-models) |
+
+Module 03 includes statistics within the mathematics topic. Module 06 connects building a first model with evaluating its results. Modules 02–06 currently contain placeholders. The two later phases remain planned, with seven topics each.
 
 ### Phase 2 — Intermediate
 
@@ -37,6 +43,8 @@ My objective is to develop practical engineering skills, solve real-world busine
 - Scalable AI system design
 - Enterprise AI projects
 
+For defensive applications of these skills, see the [AI for Cybersecurity pathway](../cybersecurity/00-Masterclass-Management/masterclass-roadmap.md#ai-for-cybersecurity). Use the linked project folders for joint work.
+
 ## Learning Methodology
 
 My training follows an accelerated mastery-through-building approach combining:
@@ -53,9 +61,11 @@ My training follows an accelerated mastery-through-building approach combining:
 
 | Project                             | Status      |
 | ----------------------------------- | ----------- |
-| Mobile Money Fraud Detection System | Planned     |
-| Business Automation Toolkit         | Planned     |
-| Customer Segmentation System        | In progress |
+| [Mobile Money Fraud Detection System](04-portfolio-projects/project-01-mobile-money-fraud-detection) | Planned |
+| [Business Automation Toolkit](04-portfolio-projects/project-02-business-automation-toolkit) | Planned |
+| [Customer Segmentation System](04-portfolio-projects/project-03-customer-segmentation) | In progress |
+
+The Customer Segmentation status reflects the learning record. As of 2026-12-18, all three project folders contain only placeholders.
 
 ## Technologies
 
@@ -75,8 +85,8 @@ Last updated 2026-12-18 (Codex verified the Git history).
 
 I aim to develop the technical and problem-solving skills required to work as an AI engineer, build intelligent applications and deliver practical AI solutions to businesses.
 
-## Repository Purpose
+## Track Purpose
 
-This repository serves as a record of my learning progress, practical implementations, independent assessments and professional portfolio development.
+This track serves as a record of my learning progress, practical implementations, independent assessments and professional portfolio development.
 
 It will evolve continuously as I develop new engineering competencies.
