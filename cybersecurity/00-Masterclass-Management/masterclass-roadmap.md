@@ -33,6 +33,18 @@ Use [M28](../03-Phase-3-Advanced-Expert/M28-Detection-Engineering) for detection
 
 Summarize the results, limitations and human review process in [P23](../04-Professional-Portfolio/03-Advanced-Projects/P23-AI-Assisted-Security-Platform) (AI-Assisted Security Platform). Link to the original work in each project folder to avoid copying it.
 
+### Evidence for the AI for Cybersecurity pathway
+
+Keep these planned activities within M01–M38. Use synthetic data in an authorized lab and link to evidence in the existing project folders.
+
+| Phase | Existing work | Evidence to collect |
+| --- | --- | --- |
+| 1 | M06, M11, M12 and P04 | Save a labeled sample of log events, the rule used and its expected and actual alerts. |
+| 2 | M14, M24, P07 and P16 | Compare the rule and AI review on the same log events. Count false alarms and missed events separately. Keep the phishing message results separate from the log results. |
+| 3 | M28, M36 and P23 | Repeat the comparison on unseen examples. Record failures, limitations and decisions that required human review. |
+
+For [P24 · LLM Security Assessment](../04-Professional-Portfolio/03-Advanced-Projects/P24-LLM-Security-Assessment), use M36 topics T04–T06 and T08 to check data protection, retrieval permissions and agent approvals. Record the expected behavior, observed behavior and supporting evidence for each check. Link the findings to P23 where relevant.
+
 ## Portfolio and progress records
 
 Keep the [professional portfolio](../04-Professional-Portfolio) identifiers P01–P25 and C01–C03. The five [joint AI projects](../07-Cross-Masterclass-Projects/02-AI-Engineering-and-Cybersecurity) remain planned. Record assessment outcomes only when supported by learner submissions or tutor feedback.

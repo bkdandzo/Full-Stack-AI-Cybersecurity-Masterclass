@@ -45,6 +45,39 @@ Module 03 includes statistics within the mathematics topic. Module 06 connects b
 
 For defensive applications of these skills, see the [AI for Cybersecurity pathway](../cybersecurity/00-Masterclass-Management/masterclass-roadmap.md#ai-for-cybersecurity). Use the linked project folders for joint work.
 
+### Suggested practice across the 20 topics
+
+These activities expand the existing topics. They are planned practice and carry no assessment credit.
+
+#### Phase 1 — Build and check a first model
+
+- **01 · AI fundamentals** — Explain when a rule is enough and when learning from examples could help.
+- **02 · Python** — Write small functions for synthetic customer records and test missing or invalid inputs.
+- **03 · Mathematics and statistics** — Compare distributions and explain how units affect distance measurements.
+- **04 · Data engineering** — Define a schema, check for duplicates and document how missing values are handled.
+- **05 · Machine learning** — Compare classification and clustering. Identify what evidence would make each result useful.
+- **06 · Model development and evaluation** — Compare a first model with a simple baseline on held-out data and explain its errors.
+
+#### Phase 2 — Turn models into applications
+
+- **Applied machine learning** — For Customer Segmentation, check whether groups remain stable when the sample changes.
+- **Deep learning** — Compare training and validation results to spot overfitting.
+- **Computer vision** — Review misclassified images by class and lighting condition.
+- **Natural language processing** — Build a text classifier and inspect errors on ambiguous messages.
+- **Transformers and large language models** — Compare answers on a fixed set of questions and record unsupported claims.
+- **Retrieval-augmented generation** — Check whether retrieved passages support each answer and test questions with no supporting source.
+- **AI application development** — Expose a model through an API and test input validation, timeouts and error responses.
+
+#### Phase 3 — Operate and review AI systems
+
+- **Advanced LLM engineering** — Compare answer quality, response time and estimated cost on the same examples.
+- **Agentic AI systems** — Limit tool permissions and test that changes require human approval.
+- **MLOps and LLMOps** — Version data, models and prompts. Rehearse a rollback after a failed evaluation.
+- **AI security and governance** — Document data access, privacy risks and who reviews failures.
+- **Cloud infrastructure** — Plan a deployment with restricted access, monitoring and a spending limit.
+- **Scalable AI system design** — Test a local service under increasing load and identify its first bottleneck.
+- **Enterprise AI projects** — Document the business goal, acceptance criteria, evaluation results and remaining risks.
+
 ## Learning Methodology
 
 My training follows an accelerated mastery-through-building approach combining:
