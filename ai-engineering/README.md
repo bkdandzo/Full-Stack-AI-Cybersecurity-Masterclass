@@ -63,11 +63,11 @@ The planned technology stack includes Python, SQL, Git, NumPy, Pandas, Scikit-le
 
 ## Current Learning Progress
 
-Last updated 2026-12-11.
+Last updated 2026-12-18 (Codex verified the Git history).
 
 - **Learning position.** Phase 1 (Absolute Beginner), Module 01 (Introduction to Artificial Intelligence), Lesson 1.1 (What Is Artificial Intelligence?), Topic 7 (Types of Machine Learning), Subtopic 7.2 (Unsupervised Learning).
 - **Completed assessment.** Concept 7.2.1, Fundamental Understanding. Assessment 11A passed with **15/15 (100%)**. The result comes from the previous ChatGPT learning conversation on December 11, 2026, as reported in the reconciliation. The local [11A assessment file](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-01-fundamental-understanding/assessment-11a.md) is empty.
-- **Competency evidence.** The 11A result records conceptual understanding of unsupervised learning. Local notes describe learning from unlabeled data, customer segmentation, and the need to validate discovered patterns. Those notes have uncommitted edits. [Concept 7.2.1 notes](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-01-fundamental-understanding/notes.md)
+- **Competency evidence.** The 11A result records conceptual understanding of unsupervised learning. Local notes describe learning from unlabeled data, customer segmentation, and the need to validate discovered patterns. Commit `2406791` includes the Concept 7.2.1 notes. [Concept 7.2.1 notes](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-01-fundamental-understanding/notes.md)
 - **Current concept and next action.** Concept 7.2.2, Measuring Similarity. Assessment 11B is awaiting independent submission. Use the original exercise with A = 120, B = 135, C = 45 and D = 110. Independently calculate the requested distances, use Python’s `abs()`, and explain the limitations of single-feature similarity.
 - **Outstanding evidence.** Distance calculation and interpretation are awaiting assessment. The local [similarity exercise](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-02-how-unsupervised-learning-works/01-measuring-similarity.py) and [11B submission file](01-phase-1-absolute-beginner/module-01-introduction-to-ai/lesson-01-01-what-is-ai/topic-07-types-of-machine-learning/07-02-unsupervised-learning/07-02-02-how-unsupervised-learning-works/assessment-11b.py) are empty.
 
