@@ -5,7 +5,11 @@
 // STAGE 04: TESTING AND DEBUGGING
 // CHALLENGE 4C.1: INTRODUCTION TO ASSERTIONS
 
-const { isLowStock } = require("./inventory-utils");
+const {
+  isLowStock,
+  getAvailableCategoryProducts,
+} = require("./inventory-utils");
+
 // const assert = require("node:assert/strict");
 
 // const stock = 5;
@@ -46,4 +50,121 @@ test("Stock just above threshold should not count as low stock", () => {
   const actual = isLowStock(stock, threshold);
 
   assert.strictEqual(actual, false);
+});
+
+// CHALLENGE 4C.4: INDEPENDENT AUTOMATED TESTING
+// TASK 4C.4B: AUTOMATED ARRAY TESTING
+const testProducts = [
+  {
+    productId: 201,
+    name: "Mouse",
+    category: "Accessories",
+    stock: 10,
+  },
+  {
+    productId: 202,
+    name: "Keyboard",
+    category: "Accessories",
+    stock: 0,
+  },
+  {
+    productId: 203,
+    name: "Laptop",
+    category: "Computers",
+    stock: 5,
+  },
+  {
+    productId: 204,
+    name: "Webcam",
+    category: "Accessories",
+    stock: 3,
+  },
+];
+
+// Test 4
+// Accessories filtering
+test("Accessories filter returns complete in-stock Mouse and Webcam objects", () => {
+  const expected = [
+    {
+      productId: 201,
+      name: "Mouse",
+      category: "Accessories",
+      stock: 10,
+    },
+    {
+      productId: 204,
+      name: "Webcam",
+      category: "Accessories",
+      stock: 3,
+    },
+  ];
+  const actual = getAvailableCategoryProducts(testProducts, "Accessories");
+  assert.deepStrictEqual(actual, expected);
+});
+
+// Test 5
+// Category with no matching products
+test("Category with no matching products returns an empty array", () => {
+  const actual = getAvailableCategoryProducts(testProducts, "Gaming");
+  assert.deepStrictEqual(actual, []);
+});
+
+// Test 6
+// Empty products array
+test("Empty products array returns an empty array", () => {
+  const actual = getAvailableCategoryProducts([], "Accessories");
+  assert.deepStrictEqual(actual, []);
+});
+
+// Test 7
+// Original data integrity
+test("Filtering does not modify the original product records", () => {
+  const snapshotBefore = JSON.stringify(testProducts);
+  getAvailableCategoryProducts(testProducts, "Accessories");
+  const snapshotAfter = JSON.stringify(testProducts);
+  assert.strictEqual(snapshotAfter, snapshotBefore);
+});
+
+// CHALLENGE 4D.1: ADDITIONAL LOW-STOCK TEST CASES
+// Test 8
+// Test 8: Negative stock should not count as low stock.
+test("Negative stock should not count as low stock", () => {
+  // Arrange
+  const stock = -3;
+  const threshold = 5;
+  const expected = false;
+
+  // Act
+  const actual = isLowStock(stock, threshold);
+
+  // Assert
+  assert.strictEqual(actual, expected);
+});
+
+// Test 9: Stock of one should qualify as low stock when the threshold is five.
+test("Stock of one should qualify as low stock", () => {
+  // Arrange
+  const stock = 1;
+  const threshold = 5;
+  const expected = true;
+
+  // Act
+  const actual = isLowStock(stock, threshold);
+
+  // Assert
+  assert.strictEqual(actual, expected);
+});
+
+// Test 10: Positive stock should not qualify when the threshold is zero.
+test("Positive stock should not qualify with a zero threshold", () => {
+  // Arrange
+  const stock = 1;
+  const threshold = 0;
+  const expected = false;
+
+  // Act
+  const actual = isLowStock(stock, threshold);
+
+  // Assert
+  assert.strictEqual(actual, expected);
 });

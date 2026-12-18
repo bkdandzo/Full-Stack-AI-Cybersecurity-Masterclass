@@ -22,7 +22,10 @@
  * - Data integrity
  */
 
-const { isLowStock } = require("./inventory-utils");
+const {
+  isLowStock,
+  getAvailableCategoryProducts,
+} = require("./inventory-utils");
 
 // SECTION 01: APPLICATION DATA
 // const products = [];
@@ -144,8 +147,9 @@ console.log(`Low-stock products: ${lowStockProducts.length}`);
 console.log(lowStockProducts);
 
 // Task 3B.4 — Available products by category
-const availableCategoryProducts = products.filter(
-  (product) => product.category === selectedCategory && product.stock > 0,
+const availableCategoryProducts = getAvailableCategoryProducts(
+  products,
+  selectedCategory,
 );
 
 if (availableCategoryProducts.length === 0) {
