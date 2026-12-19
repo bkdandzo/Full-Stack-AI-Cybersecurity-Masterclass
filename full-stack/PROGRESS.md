@@ -1,6 +1,6 @@
 # Course progress
 
-Last updated 2026-12-16. This is the authoritative full-stack learning checkpoint.
+Last updated 2026-12-19. This is the authoritative full-stack learning checkpoint.
 
 Phase 1 (Foundations), Module 06 (JavaScript Data Handling), Assessment 01, Section 07. Project 02 is the Inventory Intelligence System. Stage 03 is complete, assessed at 30/30. Stage 04 is in progress and not yet assessed. Continue **Stage 04, Task 4B.3 — Defect Detection** independently, then the rest of Challenge 4C, Automated Testing.
 
@@ -34,3 +34,13 @@ Codex checked the local files against the December 18 policy update. This entry 
 **Testing — Assisted practice, independent mastery pending.** The learner reported help from ChatGPT and Claude on some testing answers and limited confidence. The extent of help is unknown. Codex ran `node --test inventory.test.js` in the project with Node.js v24.18.0. All seven tests passed. This verifies the current run only.
 
 Finish the original Inventory requirements with guided support as needed, including refactoring, documentation and technical defence. Then check prerequisites for `.reduce()` and continue manual checks. Follow the [testing sequence](00-course-management/roadmap/EXPANDED-TOPIC-INDEX.md) and record a fresh independent retest separately.
+
+## 2026-12-19 Stage 04 defect investigation and bug report
+
+Recorded by Claude Code from the local files. The work below is not yet committed. Earlier entries remain intact, and the resume point and open items from December 18 still apply.
+
+- **4D.2, defect investigation.** The learner replaced `&&` with `||` in `getAvailableCategoryProducts()` as a controlled experiment, then restored `&&`. The defective version is kept as a comment in [inventory-utils.js](04-portfolio-projects/02-inventory-intelligence-system/inventory-utils.js).
+- **4D.3, professional bug reporting.** The learner's notes on bug report structure are in [stage-04-testing-and-debugging.js](04-portfolio-projects/02-inventory-intelligence-system/docs/stage-04-testing-and-debugging.js). The report itself is [BUG-001](04-portfolio-projects/02-inventory-intelligence-system/docs/bug-report-01-category-filter.md). It is written and awaiting review.
+- **Verification.** Claude Code ran `node --test inventory.test.js` with Node.js v24.18.0. The current code passed 10 of 10. A separate copy with the `||` defect passed 8 and failed 2: the Accessories filter test and the no-match category test. Both results match the bug report.
+- **Evidence label.** The bug report describes the work as guided practice. Independent testing mastery remains pending.
+- **Still open.** Task 4B.3 has only a heading in the test plan. The three 4D.1 tests still need comparing with the original brief. Stage 04 remains ungraded in the local record.

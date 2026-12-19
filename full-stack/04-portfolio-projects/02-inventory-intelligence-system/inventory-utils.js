@@ -11,11 +11,19 @@ function isLowStock(stock, threshold) {
 
 // CHALLENGE 4C.4: INDEPENDENT AUTOMATED TESTING
 // TASK 4C.4A: REUSABLE CATEGORY FILTERING
+
+// the correct implementation
 function getAvailableCategoryProducts(products, category) {
   return products.filter(
     (product) => product.category === category && product.stock > 0,
   );
 }
 
-module.exports = { isLowStock, getAvailableCategoryProducts };
+// the temporary defect
+// function getAvailableCategoryProducts(products, category) {
+//   return products.filter(
+//     (product) => product.category === category || product.stock > 0,
+//   );
+// }
 
+module.exports = { isLowStock, getAvailableCategoryProducts };

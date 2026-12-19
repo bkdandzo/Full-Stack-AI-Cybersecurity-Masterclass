@@ -168,3 +168,43 @@ test("Positive stock should not qualify with a zero threshold", () => {
   // Assert
   assert.strictEqual(actual, expected);
 });
+
+// CHALLENGE 4D.2: DEFECT INVESTIGATION
+
+// Concept: Investigating a software defect
+// Professional software engineers investigate the cause of a problem before attempting to fix it.
+
+// A good debugging workflow involves:
+// 1. Understanding the business requirement.
+// 2. Identifying the incorrect behaviour.
+// 3. Locating the cause.
+// 4. Correcting the defect.
+// 5. Verifying the correction.
+
+const products = [
+  { name: "Mouse", category: "Accessories", stock: 10 },
+  { name: "Keyboard", category: "Accessories", stock: 0 },
+  { name: "Monitor", category: "Computers", stock: 5 },
+  { name: "Webcam", category: "Accessories", stock: 3 },
+];
+
+// function getAvailableCategoryProducts(products, category) {
+//   return products.filter(
+//     (product) => product.category === category && product.stock > 0,
+//   );
+// }
+
+// function getAvailableCategoryProducts(products, category) {
+//   return products.filter(
+//     (product) => product.category === category || product.stock > 0,
+//   );
+// }
+getAvailableCategoryProducts(products, "Accessories");
+
+// const user = {
+//   name: "Kofi",
+//   role: "customer",
+//   active: true,
+// };
+
+// const canAccessDashboard = user.role === "admin" || user.active === true;

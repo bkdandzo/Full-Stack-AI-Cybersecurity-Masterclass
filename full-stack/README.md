@@ -4,9 +4,9 @@ Central learning repository. Original code preserved.
 
 ## Resume here
 
-**December 18, 2026 · [Inventory Intelligence System](04-portfolio-projects/02-inventory-intelligence-system/README.md) · Stage 04**
+**December 19, 2026 · Inventory Intelligence System.** Stage 03 is complete and assessed at 30/30. Stage 04 (testing and debugging) is in progress. The app and its automated tests share the low-stock and category filters, and all 10 tests pass. The latest work investigated a deliberate, category-filter defect and recorded it in a [bug report](full-stack/04-portfolio-projects/02-inventory-intelligence-system/docs/bug-report-01-category-filter.md). Task 4B.3 (defect detection) is still open in the test plan. [Project README](full-stack/04-portfolio-projects/02-inventory-intelligence-system/README.md)
 
-The app and [automated tests](04-portfolio-projects/02-inventory-intelligence-system/inventory.test.js) now share both [inventory filters](04-portfolio-projects/02-inventory-intelligence-system/inventory-utils.js). Four category tests (4C.4) and three more low-stock tests (4D.1) brought the suite from 3 to 10 tests. **All 10 passed locally.**
+The latest work covers defect investigation (4D.2) and bug reporting (4D.3). Swapping `&&` for `||` in the [category filter](04-portfolio-projects/02-inventory-intelligence-system/inventory-utils.js) made 2 of the 10 [automated tests](04-portfolio-projects/02-inventory-intelligence-system/inventory.test.js) fail. After the fix, **all 10 pass**. The investigation is written up in [BUG-001](04-portfolio-projects/02-inventory-intelligence-system/docs/bug-report-01-category-filter.md).
 
 Task 4B.3 still has only a heading in the [test plan](04-portfolio-projects/02-inventory-intelligence-system/docs/test-plan.md). Confirm its status and compare the three 4D.1 tests with the original brief. The [course checkpoint](PROGRESS.md#2026-12-18-stage-04-clarification) records the earlier seven-test run and explains why independent testing mastery remains pending.
 

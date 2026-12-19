@@ -51,3 +51,21 @@
 // The test() function receives two arguments:
 // - A descriptive name explaining what is being tested.
 // - A callback function containing the test logic.
+
+// Challenge 4D.3 — Professional Bug Reporting
+//1. What is a bug report?
+// A bug report is a document describing a software problem clearly enough for another developer to reproduce, investigate and correct it. In professional software engineering, fixing a bug is not always enough. You also need to communicate what went wrong. Teams commonly manage bug reports using GitHub Issues, Jira and similar issue-tracking tools.
+
+// 2. Structure of a professional bug report
+/*
+Section	Purpose
+Title	Short description of the problem
+Affected component	Where the problem occurs
+Steps to reproduce	How another developer can observe the problem
+Expected behaviour	What should happen
+Actual behaviour	What happens instead
+Root cause	What caused the problem
+Resolution	How the problem was corrected
+Verification	Evidence that the correction works
+Business impact	How the problem affects users or the business 
+*/
