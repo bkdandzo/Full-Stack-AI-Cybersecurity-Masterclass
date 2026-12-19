@@ -37,7 +37,7 @@ Finish the original Inventory requirements with guided support as needed, includ
 
 ## 2026-12-19 Stage 04 defect investigation and bug report
 
-Recorded by Claude Code from the local files. The work below is not yet committed. Earlier entries remain intact, and the resume point and open items from December 18 still apply.
+Recorded by Claude Code from the local files. The learner committed and pushed the work below in `5c51e66` (2026-12-19). Earlier entries remain intact, and the resume point and open items from December 18 still apply.
 
 - **4D.2, defect investigation.** The learner replaced `&&` with `||` in `getAvailableCategoryProducts()` as a controlled experiment, then restored `&&`. The defective version is kept as a comment in [inventory-utils.js](04-portfolio-projects/02-inventory-intelligence-system/inventory-utils.js).
 - **4D.3, professional bug reporting.** The learner's notes on bug report structure are in [stage-04-testing-and-debugging.js](04-portfolio-projects/02-inventory-intelligence-system/docs/stage-04-testing-and-debugging.js). The report itself is [BUG-001](04-portfolio-projects/02-inventory-intelligence-system/docs/bug-report-01-category-filter.md). It is written and awaiting review.
