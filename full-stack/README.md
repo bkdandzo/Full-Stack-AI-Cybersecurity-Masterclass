@@ -4,11 +4,13 @@ Central learning repository. Original code preserved.
 
 ## Resume here
 
-**December 19, 2026 · Inventory Intelligence System.** Stage 03 is complete and assessed at 30/30. Stage 04 (testing and debugging) is in progress. The app and its automated tests share the low-stock and category filters, and all 10 tests pass. The latest work investigated a deliberate, category-filter defect and recorded it in a [bug report](full-stack/04-portfolio-projects/02-inventory-intelligence-system/docs/bug-report-01-category-filter.md). Task 4B.3 (defect detection) is still open in the test plan. [Project README](full-stack/04-portfolio-projects/02-inventory-intelligence-system/README.md)
+**December 19, 2026 · [Inventory Intelligence System](04-portfolio-projects/02-inventory-intelligence-system/README.md) · Stage 04 · Challenge 4D.4**
+
+Stage 04 (testing and debugging) stands at 19/20, and the project total is 73/100. The next task is 4D.4, final regression verification.
 
 The latest work covers defect investigation (4D.2) and bug reporting (4D.3). Swapping `&&` for `||` in the [category filter](04-portfolio-projects/02-inventory-intelligence-system/inventory-utils.js) made 2 of the 10 [automated tests](04-portfolio-projects/02-inventory-intelligence-system/inventory.test.js) fail. After the fix, **all 10 pass**. The investigation is written up in [BUG-001](04-portfolio-projects/02-inventory-intelligence-system/docs/bug-report-01-category-filter.md).
 
-Task 4B.3 still has only a heading in the [test plan](04-portfolio-projects/02-inventory-intelligence-system/docs/test-plan.md). Confirm its status and compare the three 4D.1 tests with the original brief. The [course checkpoint](PROGRESS.md#2026-12-18-stage-04-clarification) records the earlier seven-test run and explains why independent testing mastery remains pending.
+The [course checkpoint](PROGRESS.md#2026-12-19-stage-04-marks) has the full marks and explains why independent testing mastery is still pending.
 
 - [Learning sequence and testing prerequisites](00-course-management/roadmap/EXPANDED-TOPIC-INDEX.md)
 - [Assessment rules and evidence labels](01-phase-1-foundations/06-javascript-data-handling/03-assessments/README.md)
